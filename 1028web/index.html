@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>茶葉公司首頁</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+  <!-- 側邊選單 -->
+  <aside id="sidebar">
+    <button id="toggleBtn">☰ 選單</button>
+    <nav>
+      <ul>
+        <li><img src="images/icon1.png" alt=""> <a href="begin.html">公司起源</a></li>
+        <li><img src="images/icon2.png" alt=""> <a href="giftbox.html">茶葉禮盒</a></li>
+        <li><img src="images/icon3.png" alt=""> <a href="red_tea.html">紅茶</a></li>
+        <li><img src="images/icon4.png" alt=""> <a href="green_tea.html">綠茶</a></li>
+        <li><img src="images/icon5.png" alt=""> <a href="brownrice_tea.html">玄米茶</a></li>
+        <li><img src="images/icon6.png" alt=""> <a href="oolong_tea.html">烏龍茶</a></li>
+        <li><img src="images/icon7.png" alt=""> <a href="baozong_tea.html">包種茶</a></li>
+        <li><img src="images/icon8.png" alt=""> <a href="source.html">品質來源</a></li>
+        <li><img src="images/icon9.png" alt=""> <a href="award.html">榮獲獎項</a></li>
+        <li><img src="images/icon10.png" alt=""> <a href="trace.html">生產溯源</a></li>
+        <li><img src="images/icon11.png" alt=""> <a href="report.html">檢驗報告</a></li>
+        <li><img src="images/icon12.png" alt=""> <a href="contactus.html">聯繫我們</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- 頁首 -->
+  <header>
+    <div class="banner">
+      <img src="images/banner.jpg" alt="茶園風景">
+      <div class="header-tools">
+        <select>
+          <option>中文</option>
+          <option>English</option>
+        </select>
+        <audio controls>
+          <source src="media/webmusic.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+    </div>
+  </header>
+
+  <!-- 主內容 -->
+  <main>
+    <article>
+      <h1>關於我們的茶葉</h1>
+      <div class="content">
+        我們堅持以自然農法栽培，保留茶葉最原始的香氣。每一片茶葉都經過嚴格挑選，
+        為您帶來最純淨、最回甘的茶香體驗。
+      </div>
+    </article>
+
+    <!-- 商品展示 -->
+    <div class="product-area">
+      <section class="section1">
+        <h2>紅玉紅茶</h2>
+        <img src="images/redtea.jpg" alt="紅玉紅茶">
+        <p class="price">$450</p>
+      </section>
+
+      <section class="section1">
+        <h2>文山包種茶</h2>
+        <img src="images/baozong.jpg" alt="文山包種茶">
+        <p class="price">$380</p>
+      </section>
+
+      <section class="section1">
+        <h2>玄米綠茶</h2>
+        <img src="images/brownrice.jpg" alt="玄米綠茶">
+        <p class="price">$420</p>
+      </section>
+
+      <section class="section1">
+        <h2>高山烏龍茶</h2>
+        <img src="images/oolong.jpg" alt="高山烏龍茶">
+        <p class="price">$520</p>
+      </section>
+
+      <section class="section1">
+        <h2>翠玉綠茶</h2>
+        <img src="images/green.jpg" alt="翠玉綠茶">
+        <p class="price">$400</p>
+      </section>
+
+      <section class="section1">
+        <h2>茶香禮盒</h2>
+        <img src="images/giftbox.jpg" alt="茶葉禮盒">
+        <p class="price">$1200</p>
+      </section>
+    </div>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer>
+    <a href="sitemap.html" class="left">網站地圖</a>
+    <p class="center">© 2025 茶葉公司版權所有</p>
+    <div class="right">
+      <a href="https://www.facebook.com/">Facebook</a> |
+      <a href="https://www.instagram.com/">Instagram</a> |
+      <a href="https://line.me/">Line</a>
+    </div>
+  </footer>
+
+  <!-- 側邊欄開合功能 -->
+  <script>
+    document.getElementById("toggleBtn").addEventListener("click", function() {
+      document.getElementById("sidebar").classList.toggle("collapsed");
+    });
+  </script>
+
+</body>
+</html>
